@@ -1,0 +1,30 @@
+title = "计算机科学"
+theme = "hugo-book"
+
+defaultContentLanguage = "zh"
+locale = "zh-cn"
+enableGitInfo = true
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  codeFences = true
+  style = 'manni'
+
+[menu]
+[[menu.after]]
+  name = 'Home'
+  url = 'https://qydocs.github.io/'
+  weight = 10
+  [menu.after.params]
+    bookIcon = 'home'
+    bookNewTab = false
+
+[params]
+  BookBreadcrumbs = true
+  BookPageLinks = true
+  BookSection = '/'
+
+  BookRepo = "https://github.com/qydocs/cs/"
+  BookLastChangeLink = '{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}'
